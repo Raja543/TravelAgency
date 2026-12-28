@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+  body {
+    @apply font-albert bg-white text-slate-900 antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-poppins tracking-tight text-slate-900;
+  }
+}
+
+.trivago-mint-grad {
+  background: linear-gradient(90deg, #e9faf0 36%, #ffffff 100%);
+}
+
+.trivago-mint-grad-2 {
+  background: linear-gradient(
+    90deg,
+    #e9f9ef 10%,
+    #edf7f1 35%,
+    #ebf5f0 60%,
+    #ffffff 100%
+  );
+}
+
+.glass-mint {
+  background: rgba(197, 248, 220, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+@keyframes float-gentle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float-gentle {
+  animation: float-gentle 6s ease-in-out infinite;
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}
